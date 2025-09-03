@@ -1,0 +1,13 @@
+natinf-pro/
+  .gitignore
+  settings.gradle.kts
+  build.gradle.kts
+  gradle.properties
+  app/
+    build.gradle.kts
+    src/main/AndroidManifest.xml
+    src/main/java/com/example/natinfpro/MainActivity.kt
+    src/main/java/com/example/natinfpro/ui/theme/Color.kt
+    src/main/java/com/example/natinfpro/ui/theme/Theme.kt
+    src/main/java/com/example/natinfpro/ui/theme/Type.kt
+    src/main/res/values/strings.xml
